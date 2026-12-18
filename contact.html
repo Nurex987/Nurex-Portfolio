@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Me | Nurex.dev</title>
+  <link rel="icon" href="nurex-icon-maroon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #7a0f0f;
+      --accent-hover: #5c0b0b;
+      --text: #1a1a1a;
+      --muted: #6b6b6b;
+      --border: #e6e6e6;
+      --bg-soft: #f4f4f6;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+
+    .navbar { border-bottom: 1px solid var(--border); }
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+    }
+    .logo img { height: 32px; display: block; }
+
+    .contact {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 64px 0;
+    }
+    .contact h1 {
+      font-size: clamp(1.8rem, 5vw, 2.6rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .contact p {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 46ch;
+      margin-bottom: 28px;
+    }
+    .buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border: 1px solid transparent;
+      transition: background .2s;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--bg-soft); border-color: var(--border); }
+    .btn-secondary:hover { background: var(--border); }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="nurex-logo-maroon.svg" alt="Nurex.dev"></a>
+      <a href="index.html" class="btn btn-secondary">Home</a>
+    </div>
+  </nav>
+
+  <section class="contact container" id="contact">
+    <h1>Let's work together</h1>
+    <p>Have a project or an internship in mind? Send me a message.</p>
+    <div class="buttons">
+      <a href="mailto:alaninurudeen975@gmail.com" class="btn btn-primary">Email me</a>
+      <a href="https://wa.me/2349050806635" class="btn btn-secondary" target="_blank">WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Nurex.dev</footer>
+</body>
+</html>
